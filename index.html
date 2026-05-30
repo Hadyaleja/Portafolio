@@ -1,0 +1,307 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional | Gloria Alejandra Gonzalez</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body{
+            background:#121212;
+            color:#f5f5f5;
+            line-height:1.6;
+        }
+
+        header{
+            background:linear-gradient(135deg,#000000,#1c1c1c);
+            color:white;
+            text-align:center;
+            padding:80px 20px;
+            border-bottom:3px solid #d4af37;
+        }
+
+        header h1{
+            font-size:3rem;
+            margin-bottom:10px;
+            color:#d4af37;
+        }
+
+        header p{
+            font-size:1.2rem;
+        }
+
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .card{
+            background:#1c1c1c;
+            color:#f5f5f5;
+            margin-bottom:25px;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.4);
+            border-left:4px solid #d4af37;
+        }
+
+        h2{
+            color:#d4af37;
+            margin-bottom:15px;
+            border-left:5px solid #d4af37;
+            padding-left:10px;
+        }
+
+        h3{
+            color:#d4af37;
+            margin-bottom:10px;
+        }
+
+        .info-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .info-item{
+            background:#2b2b2b;
+            padding:20px;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .info-item:hover{
+            transform:translateY(-5px);
+        }
+
+        .info-item h3{
+            color:#d4af37;
+            margin-bottom:10px;
+        }
+
+        .skills{
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+            margin-top:15px;
+        }
+
+        .skill{
+            background:#d4af37;
+            color:#000;
+            padding:10px 15px;
+            border-radius:25px;
+            font-size:0.9rem;
+            font-weight:bold;
+        }
+
+        ul{
+            padding-left:25px;
+        }
+
+        li{
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#000;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+            border-top:3px solid #d4af37;
+        }
+
+        @media(max-width:768px){
+            header h1{
+                font-size:2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Gloria Alejandra Gonzalez</h1>
+        <p>Tecnóloga en Gestión de Proyectos | Estudiante de Administración Tecnológica</p>
+    </header>
+
+    <div class="container">
+
+        <!-- PERFIL PROFESIONAL -->
+        <section class="card">
+            <h2>Perfil Profesional</h2>
+
+            <p>
+                Tecnóloga en formulación de proyectos, actualmente estudiante de octavo semestre
+                de Administración Tecnológica. Tengo la capacidad de identificar problemas,
+                proponer soluciones y crear estrategias para un mejor funcionamiento de las
+                organizaciones, especialmente dentro de las áreas administrativas y de producción.
+            </p>
+
+            <br>
+
+            <p>
+                Cuento con experiencia como asistente administrativa y auxiliar contable.
+                Poseo habilidades en el manejo de herramientas Microsoft Office con nivel
+                intermedio-avanzado. Me considero una persona eficiente, de rápido aprendizaje,
+                con capacidad para trabajar en equipo y desempeñar mis funciones con pasión,
+                compromiso y sentido de pertenencia.
+            </p>
+        </section>
+
+        <!-- INFORMACIÓN PERSONAL -->
+        <section class="card">
+            <h2>Información Personal</h2>
+
+            <div class="info-grid">
+
+                <div class="info-item">
+                    <h3>Nombre</h3>
+                    <p>Gloria Alejandra Gonzalez</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Lugar de Nacimiento</h3>
+                    <p>Medellín, Antioquia - Colombia</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Formación Académica</h3>
+                    <p>Tecnóloga en Gestión de Proyectos</p>
+                    <p>Estudiante de 8° semestre de Administración Tecnológica</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCIA -->
+        <section class="card">
+            <h2>Experiencia Profesional</h2>
+
+            <h3>Asistente Administrativa</h3>
+            <p>
+                Apoyo en procesos administrativos, organización documental,
+                seguimiento de actividades y soporte a diferentes áreas de la organización.
+            </p>
+
+            <br>
+
+            <h3>Auxiliar Contable</h3>
+            <p>
+                Registro y control de información financiera, manejo documental
+                y apoyo en actividades relacionadas con la gestión contable.
+            </p>
+
+        </section>
+
+        <!-- PROYECTOS -->
+        <section class="card">
+
+            <h2>Proyectos Desarrollados</h2>
+
+            <div class="info-grid">
+
+                <div class="info-item">
+                    <h3>Proyecto SEMI</h3>
+                    <p>
+                        Participación en procesos de formulación, planeación y gestión
+                        de proyectos orientados al fortalecimiento organizacional.
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Proyecto FAENAR</h3>
+                    <p>
+                        Apoyo en actividades de planeación estratégica, organización
+                        y seguimiento de procesos para el cumplimiento de objetivos.
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Proyecto SHEKINA</h3>
+                    <p>
+                        Desarrollo de iniciativas enfocadas en la optimización de procesos
+                        administrativos y productivos para mejorar el desempeño organizacional.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LOGROS -->
+        <section class="card">
+            <h2>Logros Destacados</h2>
+
+            <ul>
+                <li>
+                    Ganadora del 15° Concurso Capital Semilla 2015 de la ciudad de Medellín,
+                    reconocimiento obtenido por la formulación y desarrollo de una iniciativa
+                    empresarial innovadora.
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="card">
+            <h2>Competencias y Habilidades</h2>
+
+            <div class="skills">
+
+                <span class="skill">Gestión de Proyectos</span>
+                <span class="skill">Formulación de Proyectos</span>
+                <span class="skill">Administración</span>
+                <span class="skill">Planeación Estratégica</span>
+                <span class="skill">Gestión Administrativa</span>
+                <span class="skill">Gestión de Producción</span>
+                <span class="skill">Emprendimiento</span>
+                <span class="skill">Innovación Empresarial</span>
+                <span class="skill">Microsoft Excel</span>
+                <span class="skill">Microsoft Word</span>
+                <span class="skill">PowerPoint</span>
+                <span class="skill">Análisis de Procesos</span>
+                <span class="skill">Gestión Documental</span>
+                <span class="skill">Contabilidad Básica</span>
+                <span class="skill">Resolución de Problemas</span>
+                <span class="skill">Trabajo en Equipo</span>
+                <span class="skill">Aprendizaje Rápido</span>
+
+            </div>
+        </section>
+
+        <!-- OBJETIVO -->
+        <section class="card">
+            <h2>Objetivo Profesional</h2>
+
+            <p>
+                Continuar fortaleciendo mis conocimientos en administración tecnológica,
+                gestión organizacional y dirección de proyectos, aportando valor a las
+                organizaciones mediante la optimización de procesos, la implementación
+                de estrategias eficientes y la generación de iniciativas que contribuyan
+                al crecimiento sostenible y la competitividad empresarial.
+            </p>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Gloria Alejandra Gonzalez | Portafolio Profesional</p>
+    </footer>
+
+</body>
+</html>
+```
